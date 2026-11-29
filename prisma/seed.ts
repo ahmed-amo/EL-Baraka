@@ -52,6 +52,13 @@ async function main() {
     where: { id: "singleton" },
     update: {
       aboutImageUrl: settings.aboutImageUrl,
+      phone: settings.phone,
+      phoneHref: settings.phoneHref,
+      fax: settings.fax,
+      address: settings.address,
+      facebookUrl: settings.facebookUrl,
+      linkedinUrl: settings.linkedinUrl,
+      instagramUrl: settings.instagramUrl,
     },
     create: {
       id: "singleton",

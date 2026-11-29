@@ -11,8 +11,8 @@ export function JsonLd({ settings }: { settings: SiteSettingsData }) {
     url: siteUrl(),
     image: `${siteUrl()}/Elbaraka-Logo.png`,
     logo: `${siteUrl()}/Elbaraka-Logo.png`,
-    telephone: "+21321595959",
-    faxNumber: "+21321585858",
+    telephone: settings.phoneHref.replace(/^tel:/, ""),
+    faxNumber: "+21330547771",
     email: settings.email,
     description: settings.metaDescription,
     address: {

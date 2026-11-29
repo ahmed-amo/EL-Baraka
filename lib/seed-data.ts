@@ -7,10 +7,10 @@ export const INTRO =
   "Créée en 1996, S.A.R.L. EL BARAKA CONSEIL est une société spécialisée dans le gardiennage, le transport de fonds et de produits sensibles. Avec un capital social de 10.500.000 DA, grâce à nos moyens déployés et à notre expertise de plus de 30 ans, nous garantissons une prestation de qualité, adaptée à vos besoins spécifiques, tout en assurant la confidentialité de nos relations et en respectant la réglementation en vigueur.";
 
 export const defaultSettings = (): SiteSettingsData => ({
-  phone: "021 59 59 59",
-  phoneHref: "tel:+21321595959",
-  fax: "021 58 58 58",
-  address: "Siège social : Le Cirque, Jijel 18000, Algérie",
+  phone: "039 892 956",
+  phoneHref: "tel:+21339892956",
+  fax: "030 547 771",
+  address: "20, Rue Mohammed Boubzari, Jijel, Algérie",
   email: process.env.MAIL_TO || "contact@el-baraka-conseil.dz",
   whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, ""),
   whatsappMessage: "Bonjour EL BARAKA CONSEIL, je souhaite des informations sur vos services.",
@@ -29,7 +29,7 @@ export const defaultSettings = (): SiteSettingsData => ({
   foundedYear: 1996,
   legalName: "S.A.R.L. EL BARAKA CONSEIL",
   facebookUrl: "",
-  linkedinUrl: "",
+  linkedinUrl: "https://www.linkedin.com/company/sarl-el-baraka-conseil/",
   instagramUrl: "",
   metaTitle: "EL BARAKA CONSEIL | Gardiennage, sécurité privée et transport de fonds en Algérie",
   metaDescription:

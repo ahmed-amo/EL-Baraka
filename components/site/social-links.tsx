@@ -40,15 +40,11 @@ export function SocialLinks({
     <div className={className}>
       {items.map((item) => {
         const href = hrefs[item.key].trim();
-        const inner = <Icon d={item.d} />;
-        return href ? (
+        if (!href) return null;
+        return (
           <a key={item.key} href={href} target="_blank" rel="noreferrer" aria-label={item.label}>
-            {inner}
+            <Icon d={item.d} />
           </a>
-        ) : (
-          <span key={item.key} aria-label={item.label} title={item.label}>
-            {inner}
-          </span>
         );
       })}
     </div>

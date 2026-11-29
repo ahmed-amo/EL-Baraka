@@ -19,8 +19,8 @@ function brandShell(title: string, body: string) {
         </td></tr>
         <tr><td style="padding:28px 32px;font-size:15px;line-height:1.6">${body}</td></tr>
         <tr><td style="padding:0 32px 28px;font-size:12px;color:#5C6578">
-          S.A.R.L. EL BARAKA CONSEIL · Siège social : Jijel<br>
-          Tél. 021 59 59 59 · Fax 021 58 58 58<br>
+          S.A.R.L. EL BARAKA CONSEIL · 20, Rue Mohammed Boubzari, Jijel, Algérie<br>
+          Tél. 039 892 956 · Fax 030 547 771<br>
           Plus de 30 ans d'expertise · Gardiennage, sécurisation, transport de fonds et produits sensibles
         </td></tr>
       </table>
